@@ -1,0 +1,2508 @@
+{
+  "generated": "2026-12-13",
+  "source": "sample",
+  "count": 143,
+  "books": [
+    {
+      "id": "bk-0143",
+      "title": "Godaan",
+      "author": "Premchand",
+      "year": 1936,
+      "language": "Hindi",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "India",
+      "summary": "A peasant's last cow, and the debt that shapes an entire family's life.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Godaan",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Godaan",
+      "downloads": 76817,
+      "added": 20241102
+    },
+    {
+      "id": "bk-0142",
+      "title": "Premchand: Selected Stories",
+      "author": "Premchand",
+      "year": 1915,
+      "language": "Hindi",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Short Stories"
+      ],
+      "region": "India",
+      "summary": "Village life, duty and quiet dignity in the early Hindi-Urdu short story.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Premchand:+Selected+Stories",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Premchand:+Selected+Stories",
+      "downloads": 68898,
+      "added": 20241095
+    },
+    {
+      "id": "bk-0141",
+      "title": "The Gardener",
+      "author": "Rabindranath Tagore",
+      "year": 1913,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "India",
+      "summary": "Lyric poems of love and service, in Tagore's own English rendering.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Gardener",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Gardener",
+      "downloads": 60979,
+      "added": 20241088
+    },
+    {
+      "id": "bk-0140",
+      "title": "Gitanjali",
+      "author": "Rabindranath Tagore",
+      "year": 1912,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "India",
+      "summary": "Song offerings that carried a Bengali poet's voice around the world.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Gitanjali",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Gitanjali",
+      "downloads": 53060,
+      "added": 20241081
+    },
+    {
+      "id": "bk-0139",
+      "title": "The Story of My Experiments with Truth",
+      "author": "Mohandas K. Gandhi",
+      "year": 1927,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Autobiography"
+      ],
+      "region": "India",
+      "summary": "An autobiography of struggle, discipline and satyagraha, told with disarming honesty.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Story+of+My+Experiments+with+Truth",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Story+of+My+Experiments+with+Truth",
+      "downloads": 45141,
+      "added": 20241074
+    },
+    {
+      "id": "bk-0138",
+      "title": "The Interpretation of Dreams",
+      "author": "Sigmund Freud",
+      "year": 1899,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Psychology",
+        "Nonfiction"
+      ],
+      "region": "Austria",
+      "summary": "Dreams as wish-fulfilment, and the birth of a method still argued about.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Interpretation+of+Dreams",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Interpretation+of+Dreams",
+      "downloads": 37222,
+      "added": 20241067
+    },
+    {
+      "id": "bk-0137",
+      "title": "Relativity: The Special and General Theory",
+      "author": "Albert Einstein",
+      "year": 1916,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science"
+      ],
+      "region": "Germany",
+      "summary": "The physicist explains his own revolution without mathematics, for a general reader.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Relativity:+The+Special+and+General+Theory",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Relativity:+The+Special+and+General+Theory",
+      "downloads": 29303,
+      "added": 20241060
+    },
+    {
+      "id": "bk-0136",
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin",
+      "year": 1839,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science",
+        "Travel"
+      ],
+      "region": "World",
+      "summary": "Five years of observation from the Galápagos to Australia, which changed biology.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Voyage+of+the+Beagle",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Voyage+of+the+Beagle",
+      "downloads": 21384,
+      "added": 20241053
+    },
+    {
+      "id": "bk-0135",
+      "title": "On the Origin of Species",
+      "author": "Charles Darwin",
+      "year": 1859,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science",
+        "Nonfiction"
+      ],
+      "region": "England",
+      "summary": "Evidence and argument for descent with modification, set out at patient length.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=On+the+Origin+of+Species",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=On+the+Origin+of+Species",
+      "downloads": 13465,
+      "added": 20241046
+    },
+    {
+      "id": "bk-0134",
+      "title": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": 1776,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Economics",
+        "Nonfiction"
+      ],
+      "region": "Scotland",
+      "summary": "The division of labour, the invisible hand and the origins of modern economics.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Wealth+of+Nations",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Wealth+of+Nations",
+      "downloads": 5546,
+      "added": 20241039
+    },
+    {
+      "id": "bk-0133",
+      "title": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "year": 340,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Philosophy"
+      ],
+      "region": "Greece",
+      "summary": "On happiness, habit and the difficult middle between excess and deficiency.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Nicomachean+Ethics",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Nicomachean+Ethics",
+      "downloads": 93627,
+      "added": 20241032
+    },
+    {
+      "id": "bk-0132",
+      "title": "The Republic",
+      "author": "Plato",
+      "year": 375,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Philosophy"
+      ],
+      "region": "Greece",
+      "summary": "Socrates and friends ask what justice is, and end up imagining a city.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Republic",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Republic",
+      "downloads": 85708,
+      "added": 20241025
+    },
+    {
+      "id": "bk-0131",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "year": 180,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Philosophy"
+      ],
+      "region": "Rome",
+      "summary": "A Roman emperor reminding himself, daily, how to live well.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Meditations",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Meditations",
+      "downloads": 77789,
+      "added": 20241018
+    },
+    {
+      "id": "bk-0130",
+      "title": "The Analects",
+      "author": "Confucius",
+      "year": 400,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Philosophy"
+      ],
+      "region": "China",
+      "summary": "Sayings on conduct, ritual and what makes a person worth following.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Analects",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Analects",
+      "downloads": 69870,
+      "added": 20241011
+    },
+    {
+      "id": "bk-0129",
+      "title": "Dao De Jing",
+      "author": "Laozi",
+      "year": 400,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Philosophy"
+      ],
+      "region": "China",
+      "summary": "Eighty-one short chapters on the way, non-action and the strength of water.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Dao+De+Jing",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Dao+De+Jing",
+      "downloads": 61951,
+      "added": 20241004
+    },
+    {
+      "id": "bk-0128",
+      "title": "The Prophet",
+      "author": "Kahlil Gibran",
+      "year": 1923,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry",
+        "Philosophy"
+      ],
+      "region": "Lebanon",
+      "summary": "A departing sage answers questions on love, work, pain and freedom.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Prophet",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Prophet",
+      "downloads": 54032,
+      "added": 20240997
+    },
+    {
+      "id": "bk-0127",
+      "title": "Songs of Innocence and of Experience",
+      "author": "William Blake",
+      "year": 1794,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "England",
+      "summary": "Visionary poems and engravings, asking what innocence and experience really are.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience",
+      "downloads": 46113,
+      "added": 20240990
+    },
+    {
+      "id": "bk-0126",
+      "title": "The Waste Land",
+      "author": "T. S. Eliot",
+      "year": 1922,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry",
+        "Modernism"
+      ],
+      "region": "England",
+      "summary": "April, memory, and the fragments a century shored against its ruins.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Waste+Land",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Waste+Land",
+      "downloads": 38194,
+      "added": 20240983
+    },
+    {
+      "id": "bk-0125",
+      "title": "Leaves of Grass",
+      "author": "Walt Whitman",
+      "year": 1855,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "United States",
+      "summary": "America sung at the top of its voice, in free verse and unembarrassed delight.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Leaves+of+Grass",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Leaves+of+Grass",
+      "downloads": 30275,
+      "added": 20240976
+    },
+    {
+      "id": "bk-0124",
+      "title": "Paradise Lost",
+      "author": "John Milton",
+      "year": 1667,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "Cosmos",
+      "summary": "The fall of man, retold with Satan as its most energetic speaker.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Paradise+Lost",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Paradise+Lost",
+      "downloads": 22356,
+      "added": 20240969
+    },
+    {
+      "id": "bk-0123",
+      "title": "The Canterbury Tales",
+      "author": "Geoffrey Chaucer",
+      "year": 1400,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "England",
+      "summary": "Pilgrims on the road to Canterbury, and the stories they tell against each other.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Canterbury+Tales",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Canterbury+Tales",
+      "downloads": 14437,
+      "added": 20240962
+    },
+    {
+      "id": "bk-0122",
+      "title": "The Decameron",
+      "author": "Giovanni Boccaccio",
+      "year": 1353,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Short Stories"
+      ],
+      "region": "Italy",
+      "summary": "Ten people flee plague-struck Florence and tell a hundred tales.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Decameron",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Decameron",
+      "downloads": 6518,
+      "added": 20240955
+    },
+    {
+      "id": "bk-0121",
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "year": 1320,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Poetry"
+      ],
+      "region": "Italy",
+      "summary": "A journey through Hell, Purgatory and Paradise, guided at first by Virgil.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Divine+Comedy",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Divine+Comedy",
+      "downloads": 94599,
+      "added": 20240948
+    },
+    {
+      "id": "bk-0120",
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "year": 1605,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "Spain",
+      "summary": "A gentleman reads too many romances and rides out to become one.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Don+Quixote",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Don+Quixote",
+      "downloads": 86680,
+      "added": 20240941
+    },
+    {
+      "id": "bk-0119",
+      "title": "The Phantom of the Opera",
+      "author": "Gaston Leroux",
+      "year": 1910,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Horror"
+      ],
+      "region": "France",
+      "summary": "A masked figure beneath the Paris opera and the singer he wants to make immortal.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Phantom+of+the+Opera",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Phantom+of+the+Opera",
+      "downloads": 78761,
+      "added": 20240934
+    },
+    {
+      "id": "bk-0118",
+      "title": "Cousin Bette",
+      "author": "Honoré de Balzac",
+      "year": 1846,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "One woman's patient revenge on a family that pitied and used her.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Cousin+Bette",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Cousin+Bette",
+      "downloads": 70842,
+      "added": 20240927
+    },
+    {
+      "id": "bk-0117",
+      "title": "Father Goriot",
+      "author": "Honoré de Balzac",
+      "year": 1835,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "A boarding house, a ruined father, and a young man learning Paris's real rules.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Father+Goriot",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Father+Goriot",
+      "downloads": 62923,
+      "added": 20240920
+    },
+    {
+      "id": "bk-0116",
+      "title": "The Charterhouse of Parma",
+      "author": "Stendhal",
+      "year": 1839,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Italy",
+      "summary": "Love and politics in the Italian courts, written at speed and with great wit.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Charterhouse+of+Parma",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Charterhouse+of+Parma",
+      "downloads": 55004,
+      "added": 20240913
+    },
+    {
+      "id": "bk-0115",
+      "title": "The Red and the Black",
+      "author": "Stendhal",
+      "year": 1830,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "Julien Sorel's ambition, and the two roads open to a poor young man.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Red+and+the+Black",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Red+and+the+Black",
+      "downloads": 47085,
+      "added": 20240906
+    },
+    {
+      "id": "bk-0114",
+      "title": "Sentimental Education",
+      "author": "Gustave Flaubert",
+      "year": 1869,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "A young man's lifelong infatuation and the revolution going on outside.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Sentimental+Education",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Sentimental+Education",
+      "downloads": 39166,
+      "added": 20240899
+    },
+    {
+      "id": "bk-0113",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "year": 1856,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "Emma Bovary chases the romance fiction promised her, and the provinces close in.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Madame+Bovary",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Madame+Bovary",
+      "downloads": 31247,
+      "added": 20240892
+    },
+    {
+      "id": "bk-0112",
+      "title": "The Hunchback of Notre-Dame",
+      "author": "Victor Hugo",
+      "year": 1831,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Historical"
+      ],
+      "region": "France",
+      "summary": "A cathedral, a bell-ringer, and a city on the edge of revolution.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Hunchback+of+Notre-Dame",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Hunchback+of+Notre-Dame",
+      "downloads": 23328,
+      "added": 20240885
+    },
+    {
+      "id": "bk-0111",
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "year": 1862,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "France",
+      "summary": "A stolen loaf of bread, a determined inspector, and a long road to dignity.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Les+Misérables",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Les+Misérables",
+      "downloads": 15409,
+      "added": 20240878
+    },
+    {
+      "id": "bk-0110",
+      "title": "Twenty Years After",
+      "author": "Alexandre Dumas",
+      "year": 1845,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure",
+        "Historical"
+      ],
+      "region": "France",
+      "summary": "The musketeers return, older and on opposite sides of a civil war.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Twenty+Years+After",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Twenty+Years+After",
+      "downloads": 7490,
+      "added": 20240871
+    },
+    {
+      "id": "bk-0109",
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "year": 1844,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure",
+        "Historical"
+      ],
+      "region": "France",
+      "summary": "A young Gascon joins four friends and the plots of the queen's court.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Three+Musketeers",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Three+Musketeers",
+      "downloads": 95571,
+      "added": 20240864
+    },
+    {
+      "id": "bk-0108",
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "year": 1844,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "France",
+      "summary": "Betrayal, prison, treasure, and a very patient revenge.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Count+of+Monte+Cristo",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Count+of+Monte+Cristo",
+      "downloads": 87652,
+      "added": 20240857
+    },
+    {
+      "id": "bk-0107",
+      "title": "From the Earth to the Moon",
+      "author": "Jules Verne",
+      "year": 1865,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction"
+      ],
+      "region": "United States",
+      "summary": "A gun club decides, with total confidence, to fire three men at the moon.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=From+the+Earth+to+the+Moon",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=From+the+Earth+to+the+Moon",
+      "downloads": 79733,
+      "added": 20240850
+    },
+    {
+      "id": "bk-0106",
+      "title": "Journey to the Center of the Earth",
+      "author": "Jules Verne",
+      "year": 1864,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "region": "Iceland",
+      "summary": "An old manuscript, a descent through a volcano, and a world beneath the crust.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Journey+to+the+Center+of+the+Earth",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Journey+to+the+Center+of+the+Earth",
+      "downloads": 71814,
+      "added": 20240843
+    },
+    {
+      "id": "bk-0105",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "year": 1872,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "World",
+      "summary": "A wager, a journey east, and a punctual Englishman who learns to hurry.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Around+the+World+in+Eighty+Days",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Around+the+World+in+Eighty+Days",
+      "downloads": 63895,
+      "added": 20240836
+    },
+    {
+      "id": "bk-0104",
+      "title": "Twenty Thousand Leagues Under the Seas",
+      "author": "Jules Verne",
+      "year": 1870,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "region": "Atlantic Ocean",
+      "summary": "Captain Nemo's Nautilus, a tour of the ocean floor, and a science that outruns empire.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Twenty+Thousand+Leagues+Under+the+Seas",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Twenty+Thousand+Leagues+Under+the+Seas",
+      "downloads": 55976,
+      "added": 20240829
+    },
+    {
+      "id": "bk-0103",
+      "title": "Dead Souls",
+      "author": "Nikolai Gogol",
+      "year": 1842,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "Russia",
+      "summary": "A con man buys the names of dead serfs and travels through Russian grotesquerie.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Dead+Souls",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Dead+Souls",
+      "downloads": 48057,
+      "added": 20240822
+    },
+    {
+      "id": "bk-0102",
+      "title": "Fathers and Sons",
+      "author": "Ivan Turgenev",
+      "year": 1862,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Russia",
+      "summary": "Generations collide over ideas, love and what a useful life looks like.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Fathers+and+Sons",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Fathers+and+Sons",
+      "downloads": 40138,
+      "added": 20240815
+    },
+    {
+      "id": "bk-0101",
+      "title": "The Death of Ivan Ilyich",
+      "author": "Leo Tolstoy",
+      "year": 1886,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Novella"
+      ],
+      "region": "Russia",
+      "summary": "A successful man meets the one experience success never prepared him for.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Death+of+Ivan+Ilyich",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Death+of+Ivan+Ilyich",
+      "downloads": 32219,
+      "added": 20240808
+    },
+    {
+      "id": "bk-0100",
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "year": 1878,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Russia",
+      "summary": "Two marriages, two kinds of love, and a society that forgives very unevenly.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Anna+Karenina",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Anna+Karenina",
+      "downloads": 24300,
+      "added": 20240801
+    },
+    {
+      "id": "bk-0099",
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "year": 1869,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Historical"
+      ],
+      "region": "Russia",
+      "summary": "Five families, one invasion, and a portrait of history as something nobody controls.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=War+and+Peace",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=War+and+Peace",
+      "downloads": 16381,
+      "added": 20240794
+    },
+    {
+      "id": "bk-0098",
+      "title": "Notes from Underground",
+      "author": "Fyodor Dostoevsky",
+      "year": 1864,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Russia",
+      "summary": "A bitter, brilliant narrator explains why he cannot, or will not, be saved.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Notes+from+Underground",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Notes+from+Underground",
+      "downloads": 8462,
+      "added": 20240787
+    },
+    {
+      "id": "bk-0097",
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "year": 1880,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Russia",
+      "summary": "A father's death forces three brothers to argue about God, guilt and freedom.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Brothers+Karamazov",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Brothers+Karamazov",
+      "downloads": 543,
+      "added": 20240780
+    },
+    {
+      "id": "bk-0096",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "year": 1866,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Russia",
+      "summary": "A student murders with theory, and spends the rest of the novel with conscience.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Crime+and+Punishment",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Crime+and+Punishment",
+      "downloads": 88624,
+      "added": 20240773
+    },
+    {
+      "id": "bk-0095",
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "year": 1915,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Bohemia",
+      "summary": "A travelling salesman wakes to find he is no longer a man, and his family must cope.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Metamorphosis",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Metamorphosis",
+      "downloads": 80705,
+      "added": 20240766
+    },
+    {
+      "id": "bk-0094",
+      "title": "The Waves",
+      "author": "Virginia Woolf",
+      "year": 1931,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Modernism"
+      ],
+      "region": "England",
+      "summary": "Six voices speak themselves into being against the rhythm of the sea.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Waves",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Waves",
+      "downloads": 72786,
+      "added": 20240759
+    },
+    {
+      "id": "bk-0093",
+      "title": "To the Lighthouse",
+      "author": "Virginia Woolf",
+      "year": 1927,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Modernism"
+      ],
+      "region": "England",
+      "summary": "A summer house, a family, a painting, and ten years that pass between two days.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=To+the+Lighthouse",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=To+the+Lighthouse",
+      "downloads": 64867,
+      "added": 20240752
+    },
+    {
+      "id": "bk-0092",
+      "title": "Mrs Dalloway",
+      "author": "Virginia Woolf",
+      "year": 1925,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Modernism"
+      ],
+      "region": "England",
+      "summary": "A single June day in London, and the inner lives of a dozen people among the flowers.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Mrs+Dalloway",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Mrs+Dalloway",
+      "downloads": 56948,
+      "added": 20240745
+    },
+    {
+      "id": "bk-0091",
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "year": 1914,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Short Stories"
+      ],
+      "region": "Ireland",
+      "summary": "Fifteen stories of ordinary lives in Dublin and their quiet moments of revelation.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Dubliners",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Dubliners",
+      "downloads": 49029,
+      "added": 20240738
+    },
+    {
+      "id": "bk-0090",
+      "title": "A Portrait of the Artist as a Young Man",
+      "author": "James Joyce",
+      "year": 1916,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Ireland",
+      "summary": "A boy grows into an artist who must leave silence, exile and cunning behind.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Portrait+of+the+Artist+as+a+Young+Man",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Portrait+of+the+Artist+as+a+Young+Man",
+      "downloads": 41110,
+      "added": 20240731
+    },
+    {
+      "id": "bk-0089",
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "year": 1922,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Modernism"
+      ],
+      "region": "Ireland",
+      "summary": "One Dublin day, told across a hundred styles, following Bloom and Stephen.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Ulysses",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Ulysses",
+      "downloads": 33191,
+      "added": 20240724
+    },
+    {
+      "id": "bk-0088",
+      "title": "Women in Love",
+      "author": "D. H. Lawrence",
+      "year": 1920,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Two sisters, two friends, and love as a battle of wills.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Women+in+Love",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Women+in+Love",
+      "downloads": 25272,
+      "added": 20240717
+    },
+    {
+      "id": "bk-0087",
+      "title": "The Rainbow",
+      "author": "D. H. Lawrence",
+      "year": 1915,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Three generations of a family and the long search for a whole life.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Rainbow",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Rainbow",
+      "downloads": 17353,
+      "added": 20240710
+    },
+    {
+      "id": "bk-0086",
+      "title": "Sons and Lovers",
+      "author": "D. H. Lawrence",
+      "year": 1913,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "A miner's family, a mother's love and a young man's difficult freedom.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Sons+and+Lovers",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Sons+and+Lovers",
+      "downloads": 9434,
+      "added": 20240703
+    },
+    {
+      "id": "bk-0085",
+      "title": "A Passage to India",
+      "author": "E. M. Forster",
+      "year": 1924,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "India",
+      "summary": "Colonial friendship, misunderstanding and a cave whose echo changes everything.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Passage+to+India",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Passage+to+India",
+      "downloads": 1515,
+      "added": 20240696
+    },
+    {
+      "id": "bk-0084",
+      "title": "Howards End",
+      "author": "E. M. Forster",
+      "year": 1910,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Two families, one house, and the question of who belongs to whom.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Howards+End",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Howards+End",
+      "downloads": 89596,
+      "added": 20240689
+    },
+    {
+      "id": "bk-0083",
+      "title": "A Room with a View",
+      "author": "E. M. Forster",
+      "year": 1908,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "Italy",
+      "summary": "Florence, a view, and a young woman who must decide what she wants.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Room+with+a+View",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Room+with+a+View",
+      "downloads": 81677,
+      "added": 20240682
+    },
+    {
+      "id": "bk-0082",
+      "title": "O Pioneers!",
+      "author": "Willa Cather",
+      "year": 1913,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "Alexandra Bergson holds a farm and a family together on the Nebraska plain.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=O+Pioneers!",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=O+Pioneers!",
+      "downloads": 73758,
+      "added": 20240675
+    },
+    {
+      "id": "bk-0081",
+      "title": "My Antonia",
+      "author": "Willa Cather",
+      "year": 1918,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "Prairie life, immigrant families and a friendship that lasts a lifetime.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=My+Antonia",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=My+Antonia",
+      "downloads": 65839,
+      "added": 20240668
+    },
+    {
+      "id": "bk-0080",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "year": 1899,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "Edna Pontellier's search for selfhood in a society that allows her none.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Awakening",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Awakening",
+      "downloads": 57920,
+      "added": 20240661
+    },
+    {
+      "id": "bk-0079",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "year": 1920,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "Newland Archer and the rigid, glittering world of old New York.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Age+of+Innocence",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Age+of+Innocence",
+      "downloads": 50001,
+      "added": 20240654
+    },
+    {
+      "id": "bk-0078",
+      "title": "Ethan Frome",
+      "author": "Edith Wharton",
+      "year": 1911,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "A bleak New England farm, a trapped marriage and a reckless love.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Ethan+Frome",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Ethan+Frome",
+      "downloads": 42082,
+      "added": 20240647
+    },
+    {
+      "id": "bk-0077",
+      "title": "The House of Mirth",
+      "author": "Edith Wharton",
+      "year": 1905,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "Lily Bart navigates New York society with beauty as her only currency.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+House+of+Mirth",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+House+of+Mirth",
+      "downloads": 34163,
+      "added": 20240640
+    },
+    {
+      "id": "bk-0076",
+      "title": "Sister Carrie",
+      "author": "Theodore Dreiser",
+      "year": 1900,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "A country girl comes to Chicago, and the city takes her where it will.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Sister+Carrie",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Sister+Carrie",
+      "downloads": 26244,
+      "added": 20240633
+    },
+    {
+      "id": "bk-0075",
+      "title": "The Red Badge of Courage",
+      "author": "Stephen Crane",
+      "year": 1895,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "War"
+      ],
+      "region": "United States",
+      "summary": "A young soldier in the Civil War confronts fear and discovers what courage actually is.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Red+Badge+of+Courage",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Red+Badge+of+Courage",
+      "downloads": 18325,
+      "added": 20240626
+    },
+    {
+      "id": "bk-0074",
+      "title": "Washington Square",
+      "author": "Henry James",
+      "year": 1880,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "United States",
+      "summary": "A plain heiress, a charming suitor, and a father too sure of himself.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Washington+Square",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Washington+Square",
+      "downloads": 10406,
+      "added": 20240619
+    },
+    {
+      "id": "bk-0073",
+      "title": "Daisy Miller",
+      "author": "Henry James",
+      "year": 1878,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Italy",
+      "summary": "A young American in Europe and the rumour machine that destroys her reputation.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Daisy+Miller",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Daisy+Miller",
+      "downloads": 2487,
+      "added": 20240612
+    },
+    {
+      "id": "bk-0072",
+      "title": "The Portrait of a Lady",
+      "author": "Henry James",
+      "year": 1881,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Isabel Archer chooses badly, and must live with a marriage she cannot escape.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Portrait+of+a+Lady",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Portrait+of+a+Lady",
+      "downloads": 90568,
+      "added": 20240605
+    },
+    {
+      "id": "bk-0071",
+      "title": "The Turn of the Screw",
+      "author": "Henry James",
+      "year": 1898,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "A governess alone with two children believes something is watching them.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Turn+of+the+Screw",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Turn+of+the+Screw",
+      "downloads": 82649,
+      "added": 20240598
+    },
+    {
+      "id": "bk-0070",
+      "title": "The Mystery of Edwin Drood",
+      "author": "Charles Dickens",
+      "year": 1870,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery"
+      ],
+      "region": "England",
+      "summary": "The last, unfinished novel: a disappearance, an opium den and no answer.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mystery+of+Edwin+Drood",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mystery+of+Edwin+Drood",
+      "downloads": 74730,
+      "added": 20240591
+    },
+    {
+      "id": "bk-0069",
+      "title": "Barnaby Rudge",
+      "author": "Charles Dickens",
+      "year": 1841,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Historical"
+      ],
+      "region": "England",
+      "summary": "The Gordon Riots and a mysterious murder forty years unsolved.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Barnaby+Rudge",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Barnaby+Rudge",
+      "downloads": 66811,
+      "added": 20240584
+    },
+    {
+      "id": "bk-0068",
+      "title": "The Pickwick Papers",
+      "author": "Charles Dickens",
+      "year": 1837,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Comedy"
+      ],
+      "region": "England",
+      "summary": "The comic adventures of the Pickwick Club, Dickens's first great success.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Pickwick+Papers",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Pickwick+Papers",
+      "downloads": 58892,
+      "added": 20240577
+    },
+    {
+      "id": "bk-0067",
+      "title": "Our Mutual Friend",
+      "author": "Charles Dickens",
+      "year": 1865,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "A fortune made from dust and the people circling it.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Our+Mutual+Friend",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Our+Mutual+Friend",
+      "downloads": 50973,
+      "added": 20240570
+    },
+    {
+      "id": "bk-0066",
+      "title": "Little Dorrit",
+      "author": "Charles Dickens",
+      "year": 1857,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "Debtors' prison, bureaucratic inertia and a quiet, generous heroine.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Little+Dorrit",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Little+Dorrit",
+      "downloads": 43054,
+      "added": 20240563
+    },
+    {
+      "id": "bk-0065",
+      "title": "Nicholas Nickleby",
+      "author": "Charles Dickens",
+      "year": 1839,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "A young man faces a cruel schoolmaster and the theatrical world that rescues him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Nicholas+Nickleby",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Nicholas+Nickleby",
+      "downloads": 35135,
+      "added": 20240556
+    },
+    {
+      "id": "bk-0064",
+      "title": "Wives and Daughters",
+      "author": "Elizabeth Gaskell",
+      "year": 1866,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Growing up, stepmothers and love in an English village, unfinished at the author's death.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Wives+and+Daughters",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Wives+and+Daughters",
+      "downloads": 27216,
+      "added": 20240549
+    },
+    {
+      "id": "bk-0063",
+      "title": "North and South",
+      "author": "Elizabeth Gaskell",
+      "year": 1855,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "England",
+      "summary": "A southern rector's daughter meets the cotton mills — and their owner — of the north.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=North+and+South",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=North+and+South",
+      "downloads": 19297,
+      "added": 20240542
+    },
+    {
+      "id": "bk-0062",
+      "title": "Cranford",
+      "author": "Elizabeth Gaskell",
+      "year": 1853,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Gentle, funny sketches of the ladies of a small town living on very little.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Cranford",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Cranford",
+      "downloads": 11378,
+      "added": 20240535
+    },
+    {
+      "id": "bk-0061",
+      "title": "Vanity Fair",
+      "author": "William Makepeace Thackeray",
+      "year": 1848,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "Becky Sharp climbs society with no money and plenty of nerve.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Vanity+Fair",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Vanity+Fair",
+      "downloads": 3459,
+      "added": 20240528
+    },
+    {
+      "id": "bk-0060",
+      "title": "The Way We Live Now",
+      "author": "Anthony Trollope",
+      "year": 1875,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "A swindler of enormous charm and the respectable society that feeds him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Way+We+Live+Now",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Way+We+Live+Now",
+      "downloads": 91540,
+      "added": 20240521
+    },
+    {
+      "id": "bk-0059",
+      "title": "Barchester Towers",
+      "author": "Anthony Trollope",
+      "year": 1857,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Church politics and matchmaking in a cathedral town.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Barchester+Towers",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Barchester+Towers",
+      "downloads": 83621,
+      "added": 20240514
+    },
+    {
+      "id": "bk-0058",
+      "title": "The Woman in White",
+      "author": "Wilkie Collins",
+      "year": 1859,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "A midnight meeting with a woman dressed in white unravels a conspiracy of identity and inheritance.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Woman+in+White",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Woman+in+White",
+      "downloads": 75702,
+      "added": 20240507
+    },
+    {
+      "id": "bk-0057",
+      "title": "The Moonstone",
+      "author": "Wilkie Collins",
+      "year": 1868,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery"
+      ],
+      "region": "England",
+      "summary": "A cursed Indian diamond vanishes from an English country house on a birthday night.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Moonstone",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Moonstone",
+      "downloads": 67783,
+      "added": 20240500
+    },
+    {
+      "id": "bk-0056",
+      "title": "Kim",
+      "author": "Rudyard Kipling",
+      "year": 1901,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure",
+        "Fiction"
+      ],
+      "region": "India",
+      "summary": "An orphaned Irish boy follows a Tibetan lama across the roads of colonial India.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Kim",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Kim",
+      "downloads": 59864,
+      "added": 20240493
+    },
+    {
+      "id": "bk-0055",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "year": 1894,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Children",
+        "Adventure"
+      ],
+      "region": "India",
+      "summary": "Mowgli grows up among wolves, and the jungle keeps its own law.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Jungle+Book",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Jungle+Book",
+      "downloads": 51945,
+      "added": 20240486
+    },
+    {
+      "id": "bk-0054",
+      "title": "The Sea-Wolf",
+      "author": "Jack London",
+      "year": 1904,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "Pacific Ocean",
+      "summary": "A shipwrecked literary critic is taken aboard a sealing schooner run by a brutal, brilliant captain.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Sea-Wolf",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Sea-Wolf",
+      "downloads": 44026,
+      "added": 20240479
+    },
+    {
+      "id": "bk-0053",
+      "title": "White Fang",
+      "author": "Jack London",
+      "year": 1906,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "Canada",
+      "summary": "A wolf-dog born in the wild learns, slowly, how to trust a human hand.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=White+Fang",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=White+Fang",
+      "downloads": 36107,
+      "added": 20240472
+    },
+    {
+      "id": "bk-0052",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "year": 1903,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "Canada",
+      "summary": "A domesticated dog is stolen into the Yukon and remembers something wilder.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Call+of+the+Wild",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Call+of+the+Wild",
+      "downloads": 28188,
+      "added": 20240465
+    },
+    {
+      "id": "bk-0051",
+      "title": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "year": 1903,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Nonfiction",
+        "Essays"
+      ],
+      "region": "United States",
+      "summary": "Essays on race, education and American life that shaped a century of thought.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Souls+of+Black+Folk",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Souls+of+Black+Folk",
+      "downloads": 20269,
+      "added": 20240458
+    },
+    {
+      "id": "bk-0050",
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "year": 1854,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Nonfiction",
+        "Nature"
+      ],
+      "region": "United States",
+      "summary": "Two years in a cabin by a pond, and a case for living deliberately.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Walden",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Walden",
+      "downloads": 12350,
+      "added": 20240451
+    },
+    {
+      "id": "bk-0049",
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "year": 1868,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Family"
+      ],
+      "region": "United States",
+      "summary": "Four sisters grow up through the Civil War years, with money short and affection plentiful.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Little+Women",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Little+Women",
+      "downloads": 4431,
+      "added": 20240444
+    },
+    {
+      "id": "bk-0048",
+      "title": "The Prince and the Pauper",
+      "author": "Mark Twain",
+      "year": 1881,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Adventure"
+      ],
+      "region": "England",
+      "summary": "Two boys who look identical trade lives, and both learn what power is really for.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Prince+and+the+Pauper",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Prince+and+the+Pauper",
+      "downloads": 92512,
+      "added": 20240437
+    },
+    {
+      "id": "bk-0047",
+      "title": "A Connecticut Yankee in King Arthur's Court",
+      "author": "Mark Twain",
+      "year": 1889,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Satire",
+        "Fantasy"
+      ],
+      "region": "England",
+      "summary": "A nineteenth-century engineer wakes in the sixth century and tries to industrialise Camelot.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Connecticut+Yankee+in+King+Arthur's+Court",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Connecticut+Yankee+in+King+Arthur's+Court",
+      "downloads": 84593,
+      "added": 20240430
+    },
+    {
+      "id": "bk-0046",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "year": 1876,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Adventure"
+      ],
+      "region": "United States",
+      "summary": "Mischief, pirates and a graveyard secret in a small town on the river.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Tom+Sawyer",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Tom+Sawyer",
+      "downloads": 76674,
+      "added": 20240423
+    },
+    {
+      "id": "bk-0045",
+      "title": "The Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "year": 1884,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Adventure"
+      ],
+      "region": "United States",
+      "summary": "A boy and a runaway man travel the Mississippi and learn what freedom costs.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Huckleberry+Finn",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Huckleberry+Finn",
+      "downloads": 68755,
+      "added": 20240416
+    },
+    {
+      "id": "bk-0044",
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "year": 1851,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure",
+        "Fiction"
+      ],
+      "region": "Pacific Ocean",
+      "summary": "Ahab's obsessive hunt for the white whale that took his leg, told by an Ishmael who lives to tell it.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Moby-Dick",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Moby-Dick",
+      "downloads": 60836,
+      "added": 20240409
+    },
+    {
+      "id": "bk-0043",
+      "title": "The Black Arrow",
+      "author": "Robert Louis Stevenson",
+      "year": 1888,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure",
+        "Historical"
+      ],
+      "region": "England",
+      "summary": "Wars of the Roses, a wronged heir and outlaws in the greenwood.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Black+Arrow",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Black+Arrow",
+      "downloads": 52917,
+      "added": 20240402
+    },
+    {
+      "id": "bk-0042",
+      "title": "Kidnapped",
+      "author": "Robert Louis Stevenson",
+      "year": 1886,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "Scotland",
+      "summary": "A young heir is kidnapped and flees across the Highlands with a rebel swordsman.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Kidnapped",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Kidnapped",
+      "downloads": 44998,
+      "added": 20240395
+    },
+    {
+      "id": "bk-0041",
+      "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "year": 1886,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "A respectable doctor and the violent man who is, somehow, also him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Strange+Case+of+Dr+Jekyll+and+Mr+Hyde",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Strange+Case+of+Dr+Jekyll+and+Mr+Hyde",
+      "downloads": 37079,
+      "added": 20240388
+    },
+    {
+      "id": "bk-0040",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "year": 1883,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Adventure"
+      ],
+      "region": "England",
+      "summary": "A treasure map, a one-legged cook and a voyage where every sailor may be a pirate.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Treasure+Island",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Treasure+Island",
+      "downloads": 29160,
+      "added": 20240381
+    },
+    {
+      "id": "bk-0039",
+      "title": "Through the Looking-Glass",
+      "author": "Lewis Carroll",
+      "year": 1871,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Children",
+        "Fantasy"
+      ],
+      "region": "England",
+      "summary": "Alice walks into a mirror and onto a chessboard of riddles and verse.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Through+the+Looking-Glass",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Through+the+Looking-Glass",
+      "downloads": 21241,
+      "added": 20240374
+    },
+    {
+      "id": "bk-0038",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Children",
+        "Fantasy"
+      ],
+      "region": "England",
+      "summary": "A girl follows a white rabbit into a world where nonsense is law.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Alice's+Adventures+in+Wonderland",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Alice's+Adventures+in+Wonderland",
+      "downloads": 13322,
+      "added": 20240367
+    },
+    {
+      "id": "bk-0037",
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "year": 1887,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery"
+      ],
+      "region": "England",
+      "summary": "The novel that introduced Holmes and Watson as roommates at 221B Baker Street.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Study+in+Scarlet",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Study+in+Scarlet",
+      "downloads": 5403,
+      "added": 20240360
+    },
+    {
+      "id": "bk-0036",
+      "title": "The Sign of the Four",
+      "author": "Arthur Conan Doyle",
+      "year": 1890,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery"
+      ],
+      "region": "England",
+      "summary": "A stolen treasure, an exotic conspiracy and one of the doctor's most personal cases.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Sign+of+the+Four",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Sign+of+the+Four",
+      "downloads": 93484,
+      "added": 20240353
+    },
+    {
+      "id": "bk-0035",
+      "title": "The Memoirs of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "year": 1894,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery",
+        "Short Stories"
+      ],
+      "region": "England",
+      "summary": "More cases from Baker Street, including Holmes's fatal meeting at Reichenbach.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Memoirs+of+Sherlock+Holmes",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Memoirs+of+Sherlock+Holmes",
+      "downloads": 85565,
+      "added": 20240346
+    },
+    {
+      "id": "bk-0034",
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "year": 1902,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery"
+      ],
+      "region": "England",
+      "summary": "A family curse, a spectral dog and the foggy bleakness of Dartmoor.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Hound+of+the+Baskervilles",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Hound+of+the+Baskervilles",
+      "downloads": 77646,
+      "added": 20240339
+    },
+    {
+      "id": "bk-0033",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "year": 1892,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Mystery",
+        "Short Stories"
+      ],
+      "region": "England",
+      "summary": "Twelve cases that established the world's most famous consulting detective.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Sherlock+Holmes",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Adventures+of+Sherlock+Holmes",
+      "downloads": 69727,
+      "added": 20240332
+    },
+    {
+      "id": "bk-0032",
+      "title": "The Secret Agent",
+      "author": "Joseph Conrad",
+      "year": 1907,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Thriller"
+      ],
+      "region": "England",
+      "summary": "A bombing plot in London, told through a shopkeeper, his family and a double agent.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Secret+Agent",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Secret+Agent",
+      "downloads": 61808,
+      "added": 20240325
+    },
+    {
+      "id": "bk-0031",
+      "title": "Lord Jim",
+      "author": "Joseph Conrad",
+      "year": 1900,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Malay Archipelago",
+      "summary": "A young sailor spends a lifetime trying to redeem a single moment of failure.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Lord+Jim",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Lord+Jim",
+      "downloads": 53889,
+      "added": 20240318
+    },
+    {
+      "id": "bk-0030",
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "year": 1899,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "Congo",
+      "summary": "A voyage upriver in search of a mysterious agent becomes a journey into human darkness.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Heart+of+Darkness",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Heart+of+Darkness",
+      "downloads": 45970,
+      "added": 20240311
+    },
+    {
+      "id": "bk-0029",
+      "title": "The Island of Doctor Moreau",
+      "author": "H. G. Wells",
+      "year": 1896,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "region": "Pacific Ocean",
+      "summary": "A shipwrecked man finds an island where a physiologist plays at creation.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Island+of+Doctor+Moreau",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Island+of+Doctor+Moreau",
+      "downloads": 38051,
+      "added": 20240304
+    },
+    {
+      "id": "bk-0028",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "year": 1897,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction"
+      ],
+      "region": "England",
+      "summary": "A scientist achieves invisibility and is undone by what loneliness makes of him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Invisible+Man",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Invisible+Man",
+      "downloads": 30132,
+      "added": 20240297
+    },
+    {
+      "id": "bk-0027",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "year": 1898,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction"
+      ],
+      "region": "England",
+      "summary": "Martian war machines land in rural England and the empire's confidence crumbles in days.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+War+of+the+Worlds",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+War+of+the+Worlds",
+      "downloads": 22213,
+      "added": 20240290
+    },
+    {
+      "id": "bk-0026",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "year": 1895,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Science Fiction"
+      ],
+      "region": "England",
+      "summary": "An inventor travels far into the future and finds a divided, dying world.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Time+Machine",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Time+Machine",
+      "downloads": 14294,
+      "added": 20240283
+    },
+    {
+      "id": "bk-0025",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "year": 1890,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "A portrait ages and rots in an attic while its subject stays beautiful and corrupts those around him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Picture+of+Dorian+Gray",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Picture+of+Dorian+Gray",
+      "downloads": 6375,
+      "added": 20240276
+    },
+    {
+      "id": "bk-0024",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "year": 1897,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Horror",
+        "Gothic"
+      ],
+      "region": "Transylvania",
+      "summary": "Letters and diaries record a vampire's hunt across Europe and the men who chase him.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Dracula",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Dracula",
+      "downloads": 94456,
+      "added": 20240269
+    },
+    {
+      "id": "bk-0023",
+      "title": "The Last Man",
+      "author": "Mary Shelley",
+      "year": 1826,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Science Fiction"
+      ],
+      "region": "England",
+      "summary": "The last survivor of humanity looks back on a world emptied by plague.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Last+Man",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Last+Man",
+      "downloads": 86537,
+      "added": 20240262
+    },
+    {
+      "id": "bk-0022",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "year": 1818,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Science Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "A young scientist creates life, and must answer for what he has made.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Frankenstein",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Frankenstein",
+      "downloads": 78618,
+      "added": 20240255
+    },
+    {
+      "id": "bk-0021",
+      "title": "The Mayor of Casterbridge",
+      "author": "Thomas Hardy",
+      "year": 1886,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Tragedy"
+      ],
+      "region": "England",
+      "summary": "A man who sells his wife in a drunken moment rises to power, then watches the past return.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mayor+of+Casterbridge",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mayor+of+Casterbridge",
+      "downloads": 70699,
+      "added": 20240248
+    },
+    {
+      "id": "bk-0020",
+      "title": "Tess of the d'Urbervilles",
+      "author": "Thomas Hardy",
+      "year": 1891,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Tragedy"
+      ],
+      "region": "England",
+      "summary": "A young woman's fate is twisted by social judgement and an unforgiving world.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Tess+of+the+d'Urbervilles",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Tess+of+the+d'Urbervilles",
+      "downloads": 62780,
+      "added": 20240241
+    },
+    {
+      "id": "bk-0019",
+      "title": "Far from the Madding Crowd",
+      "author": "Thomas Hardy",
+      "year": 1874,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "England",
+      "summary": "Bathsheba Everdene inherits a farm and three suitors with very different intentions.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Far+from+the+Madding+Crowd",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Far+from+the+Madding+Crowd",
+      "downloads": 54861,
+      "added": 20240234
+    },
+    {
+      "id": "bk-0018",
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "year": 1861,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "A miserly weaver finds his life redeemed by a lost child at his hearth.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Silas+Marner",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Silas+Marner",
+      "downloads": 46942,
+      "added": 20240227
+    },
+    {
+      "id": "bk-0017",
+      "title": "The Mill on the Floss",
+      "author": "George Eliot",
+      "year": 1860,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Sibling bonds and the pull of the past along the river Floss.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mill+on+the+Floss",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Mill+on+the+Floss",
+      "downloads": 39023,
+      "added": 20240220
+    },
+    {
+      "id": "bk-0016",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "year": 1871,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Provincial life, ambition and marriage examined with extraordinary psychological depth.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Middlemarch",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Middlemarch",
+      "downloads": 31104,
+      "added": 20240213
+    },
+    {
+      "id": "bk-0015",
+      "title": "Hard Times",
+      "author": "Charles Dickens",
+      "year": 1854,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Social"
+      ],
+      "region": "England",
+      "summary": "Factories, facts and the crushing weight of utilitarianism on the lives of Gradgrind's family.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Hard+Times",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Hard+Times",
+      "downloads": 23185,
+      "added": 20240206
+    },
+    {
+      "id": "bk-0014",
+      "title": "Bleak House",
+      "author": "Charles Dickens",
+      "year": 1853,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "A long-running lawsuit consumes a family while fog and law drift through every corner of London.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Bleak+House",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Bleak+House",
+      "downloads": 15266,
+      "added": 20240199
+    },
+    {
+      "id": "bk-0013",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "year": 1850,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Coming of Age"
+      ],
+      "region": "England",
+      "summary": "The turbulent life of a young man, told in his own voice, from childhood to authorship.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=David+Copperfield",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=David+Copperfield",
+      "downloads": 7347,
+      "added": 20240192
+    },
+    {
+      "id": "bk-0012",
+      "title": "Oliver Twist",
+      "author": "Charles Dickens",
+      "year": 1838,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "An orphan escapes a workhouse into a world of pickpockets, kindness and unexpected inheritance.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Oliver+Twist",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Oliver+Twist",
+      "downloads": 95428,
+      "added": 20240185
+    },
+    {
+      "id": "bk-0011",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "year": 1859,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Historical"
+      ],
+      "region": "England",
+      "summary": "London and Paris in the shadow of the French Revolution, and a sacrifice that redeems a wasted life.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Tale+of+Two+Cities",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=A+Tale+of+Two+Cities",
+      "downloads": 87509,
+      "added": 20240178
+    },
+    {
+      "id": "bk-0010",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "year": 1861,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Coming of Age"
+      ],
+      "region": "England",
+      "summary": "Pip rises from a blacksmith's forge to London society on an unknown benefactor's money.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Great+Expectations",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Great+Expectations",
+      "downloads": 79590,
+      "added": 20240171
+    },
+    {
+      "id": "bk-0009",
+      "title": "The Tenant of Wildfell Hall",
+      "author": "Anne Brontë",
+      "year": 1848,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "A mysterious widow takes a house on the moors, and her diary reveals a marriage she fled.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Tenant+of+Wildfell+Hall",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=The+Tenant+of+Wildfell+Hall",
+      "downloads": 71671,
+      "added": 20240164
+    },
+    {
+      "id": "bk-0008",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "year": 1847,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "The passionate and destructive bond between Catherine Earnshaw and Heathcliff on the Yorkshire moors.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Wuthering+Heights",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Wuthering+Heights",
+      "downloads": 63752,
+      "added": 20240157
+    },
+    {
+      "id": "bk-0007",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "year": 1847,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Gothic"
+      ],
+      "region": "England",
+      "summary": "An orphaned governess finds independence, love and a troubling secret at Thornfield Hall.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Jane+Eyre",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Jane+Eyre",
+      "downloads": 55833,
+      "added": 20240150
+    },
+    {
+      "id": "bk-0006",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "year": 1811,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "England",
+      "summary": "Two sisters, one ruled by sense, the other by sensibility, navigate love, loss and modest fortunes.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Sense+and+Sensibility",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Sense+and+Sensibility",
+      "downloads": 47914,
+      "added": 20240143
+    },
+    {
+      "id": "bk-0005",
+      "title": "Northanger Abbey",
+      "author": "Jane Austen",
+      "year": 1817,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Satire"
+      ],
+      "region": "England",
+      "summary": "A young woman immersed in Gothic novels finds ordinary life both stranger and kinder than fiction.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Northanger+Abbey",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Northanger+Abbey",
+      "downloads": 39995,
+      "added": 20240136
+    },
+    {
+      "id": "bk-0004",
+      "title": "Mansfield Park",
+      "author": "Jane Austen",
+      "year": 1814,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction"
+      ],
+      "region": "England",
+      "summary": "Fanny Price grows up in a wealthy household and learns to judge character in a world of vanity.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Mansfield+Park",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Mansfield+Park",
+      "downloads": 32076,
+      "added": 20240129
+    },
+    {
+      "id": "bk-0003",
+      "title": "Emma",
+      "author": "Jane Austen",
+      "year": 1815,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Comedy of Manners"
+      ],
+      "region": "England",
+      "summary": "Emma Woodhouse believes herself a gifted matchmaker, until her schemes go entertainingly astray.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Emma",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Emma",
+      "downloads": 24157,
+      "added": 20240122
+    },
+    {
+      "id": "bk-0002",
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "year": 1817,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "England",
+      "summary": "Anne Elliot meets Captain Wentworth again after eight years apart, and must decide whether a second chance is possible.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Persuasion",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Persuasion",
+      "downloads": 16238,
+      "added": 20240115
+    },
+    {
+      "id": "bk-0001",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "language": "English",
+      "publisher": "Project Gutenberg",
+      "subjects": [
+        "Fiction",
+        "Romance"
+      ],
+      "region": "England",
+      "summary": "The arrival of Mr Bingley and his friend Mr Darcy turns the Bennet household upside down as Elizabeth Bennet learns that first impressions can be badly wrong.",
+      "readUrl": "https://www.gutenberg.org/ebooks/search/?query=Pride+and+Prejudice",
+      "downloadUrl": "https://www.gutenberg.org/ebooks/search/?query=Pride+and+Prejudice",
+      "downloads": 8319,
+      "added": 20240108
+    }
+  ]
+}
