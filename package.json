@@ -1,0 +1,23 @@
+{
+  "name": "openshelf",
+  "version": "1.0.0",
+  "description": "OpenShelf — a fast, dependency-free catalogue of open-access books, built with Node's http module.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "validate": "node scripts/validate-catalog.js",
+    "stats": "node scripts/stats.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "books",
+    "catalog",
+    "open-access",
+    "static-site",
+    "node"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: openshelf
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20.20.2
+      - key: SITE_NAME
+        value: OpenShelf
+      - key: PAGE_SIZE
+        value: 24
