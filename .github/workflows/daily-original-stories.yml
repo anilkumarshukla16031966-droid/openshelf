@@ -1,0 +1,40 @@
+name: Daily original OpenShelf books
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  create-books:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate three daily books
+        run: |
+          mkdir -p scripts
+          cp generate_daily_originals.py scripts/generate_daily_originals.py
+          cp safe_gutenberg_ids.json scripts/safe_gutenberg_ids.json
+          python3 scripts/generate_daily_originals.py
+
+      - name: Check files
+        run: |
+          node --check server.js
+          node -e "const c=require('./catalog.json'); if(!Array.isArray(c)) process.exit(1)"
+
+      - name: Commit books and artwork
+        run: |
+          git config user.name "openshelf-daily-bot"
+          git config user.email "openshelf-daily-bot@users.noreply.github.com"
+          git add catalog.json server.js public/covers public/stories
+          git diff --cached --quiet && exit 0
+          git commit -m "books: three original English stories"
+          git push
