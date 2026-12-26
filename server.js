@@ -218,7 +218,7 @@ function normalise(raw, index) {
     .slice(0, 3);
 
   const id = raw.id != null ? String(raw.id) : `bk-${index + 1}`;
-  const cover = typeof raw.cover === "string" && /^https?:\/\//.test(raw.cover) ? raw.cover : null;
+  const cover = typeof raw.cover === "string" && (/^https?:\/\//.test(raw.cover) || /^\/covers\/[A-Za-z0-9_-]+\.svg$/.test(raw.cover)) ? raw.cover : null;
   const read = raw.readOnline || raw.readUrl || raw.epub || null;
   const dl = raw.downloads;
 
