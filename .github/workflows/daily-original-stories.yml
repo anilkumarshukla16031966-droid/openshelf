@@ -2,39 +2,49 @@ name: Daily original OpenShelf books
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "0 3 * * *" # 08:30 Asia/Kolkata
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: daily-original-openshelf
+  cancel-in-progress: false
+
 jobs:
   create-books:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Generate three daily books
+      - name: Generate three original illustrated English books
         run: |
           mkdir -p scripts
           cp generate_daily_originals.py scripts/generate_daily_originals.py
           cp safe_gutenberg_ids.json scripts/safe_gutenberg_ids.json
           python3 scripts/generate_daily_originals.py
 
-      - name: Check files
+      - name: Sync the stories into the Cloudflare Worker assets
+        run: python3 scripts/sync_cloudflare_assets.py
+
+      - name: Validate files
         run: |
           node --check server.js
           node -e "const c=require('./catalog.json'); if(!Array.isArray(c)) process.exit(1)"
 
-      - name: Commit books and artwork
+      - name: Commit books, Cloudflare assets, and covers
         run: |
           git config user.name "openshelf-daily-bot"
           git config user.email "openshelf-daily-bot@users.noreply.github.com"
-          git add catalog.json server.js public/covers public/stories
-          git diff --cached --quiet && exit 0
-          git commit -m "books: three original English stories"
+          git add catalog.json server.js public/covers public/stories cf/worker/public
+          git diff --cached --quiet && echo "No changes to publish." && exit 0
+          git commit -m "books: three original English stories $(date -u +%Y-%m-%d)"
           git push
