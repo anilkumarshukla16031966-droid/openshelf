@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://openshelf.openbookhub.workers.dev/sitemap.xml
