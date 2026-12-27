@@ -21155,5 +21155,71 @@
     "downloads": 0,
     "added": 20261226,
     "source": "OpenShelf Original"
+  },
+  {
+    "id": "os-daily-20261227-01",
+    "title": "The Lantern in the Blue Station",
+    "authors": [
+      "OpenShelf Story Studio"
+    ],
+    "year": 2026,
+    "language": "English",
+    "publisher": "OpenShelf Original",
+    "subjects": [
+      "Original Fiction",
+      "Adventure",
+      "Short Reads"
+    ],
+    "summary": "An illustrated original story about Asha, a young signal keeper, who follows a small mystery at a quiet station at the edge of a forest and discovers how a community can solve more together.",
+    "cover": "/covers/os-daily-20261227-01.svg",
+    "readOnline": "/stories/os-daily-20261227-01.html",
+    "downloadUrl": "",
+    "downloads": 0,
+    "added": 20261227,
+    "source": "OpenShelf Original"
+  },
+  {
+    "id": "os-daily-20261227-02",
+    "title": "The Quiet Bell Beneath the Orchard",
+    "authors": [
+      "OpenShelf Story Studio"
+    ],
+    "year": 2026,
+    "language": "English",
+    "publisher": "OpenShelf Original",
+    "subjects": [
+      "Original Fiction",
+      "Adventure",
+      "Short Reads"
+    ],
+    "summary": "An illustrated original story about Mira, a apprentice bellmaker, who follows a small mystery at an old orchard above the river and discovers how a community can solve more together.",
+    "cover": "/covers/os-daily-20261227-02.svg",
+    "readOnline": "/stories/os-daily-20261227-02.html",
+    "downloadUrl": "",
+    "downloads": 0,
+    "added": 20261227,
+    "source": "OpenShelf Original"
+  },
+  {
+    "id": "os-daily-20261227-03",
+    "title": "The Paper Moon of Willow Lane — Lena's Discovery",
+    "authors": [
+      "OpenShelf Story Studio"
+    ],
+    "year": 2026,
+    "language": "English",
+    "publisher": "OpenShelf Original",
+    "subjects": [
+      "Original Fiction",
+      "Adventure",
+      "Short Reads"
+    ],
+    "summary": "An illustrated original story about Lena, a young printmaker, who follows a small mystery at a narrow lane where the roofs nearly touched and discovers how a community can solve more together.",
+    "cover": "/covers/os-daily-20261227-03.svg",
+    "readOnline": "/stories/os-daily-20261227-03.html",
+    "downloadUrl": "",
+    "downloads": 0,
+    "added": 20261227,
+    "source": "OpenShelf Original"
   }
 ]
